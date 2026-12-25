@@ -1,0 +1,57 @@
+{
+    "college_information": {
+        "college_name": "Malla Reddy Vishwavidhyapeeth Technical Campus",
+        "course": "B.Tech CSE AIML",
+        "subject": "Python Programming"
+    },
+    "student_records": [
+        {
+            "roll_no": "101",
+            "name": "Lakshmi",
+            "marks": {
+                "python": 85,
+                "maths": 90,
+                "english": 80
+            },
+            "total": 255,
+            "percentage": 85.0,
+            "grade": "B"
+        },
+        {
+            "roll_no": "102",
+            "name": "Ravi",
+            "marks": {
+                "python": 75,
+                "maths": 80,
+                "english": 70
+            },
+            "total": 225,
+            "percentage": 75.0,
+            "grade": "B"
+        },
+        {
+            "roll_no": "103",
+            "name": "Sita",
+            "marks": {
+                "python": 95,
+                "maths": 92,
+                "english": 88
+            },
+            "total": 275,
+            "percentage": 91.67,
+            "grade": "A"
+        },
+        {
+            "roll_no": "104",
+            "name": "Arun",
+            "marks": {
+                "python": 35,
+                "maths": 40,
+                "english": 30
+            },
+            "total": 105,
+            "percentage": 35.0,
+            "grade": "F"
+        }
+    ]
+}
